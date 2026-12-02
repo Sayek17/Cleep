@@ -1,0 +1,35 @@
+# Python / Cleep runtime
+_tools/venv/
+_tools/__pycache__/
+**/__pycache__/
+*.pyc
+.Python
+
+# Live session state
+_tools/.current
+_tools/.front_app
+_tools/.extra_video_app
+
+# Captured media & personal study output (keep local)
+**/frames/
+**/audio.wav
+**/audio.log
+**/capture.log
+**/transcript.txt
+**/notes.md
+
+# Personal course helpers (optional — remove these lines to track them)
+PLAYBOOK.md
+NOTES-GUIDE.md
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Env / secrets
+.env
+.env.*
+**/.env
